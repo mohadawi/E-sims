@@ -1,0 +1,6 @@
+framework module Pods_swiftAPIModel {
+  umbrella header "Pods-swiftAPIModel-umbrella.h"
+
+  export *
+  module * { export * }
+}

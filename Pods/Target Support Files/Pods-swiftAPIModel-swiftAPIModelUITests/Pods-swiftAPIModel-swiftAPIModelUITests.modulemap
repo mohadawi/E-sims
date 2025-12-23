@@ -1,0 +1,6 @@
+framework module Pods_swiftAPIModel_swiftAPIModelUITests {
+  umbrella header "Pods-swiftAPIModel-swiftAPIModelUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
